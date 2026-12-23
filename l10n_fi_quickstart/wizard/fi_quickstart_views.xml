@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fi_quickstart_view_form" model="ir.ui.view">
+        <field name="name">fi.quickstart.form</field>
+        <field name="model">fi.quickstart</field>
+        <field name="arch" type="xml">
+            <form string="Finnish quick start" create="0" edit="0">
+                <sheet>
+                    <h1>Finnish quick start</h1>
+                    <p class="text-muted"><field name="company_id" options="{'no_open': True}"/>: <field name="done_count" class="oe_inline"/> of 6 steps done</p>
+                    <div class="d-flex align-items-center gap-3 py-3 border-top">
+                        <div title="Done" invisible="not company_done"><i class="fa fa-fw fa-2x fa-check-circle text-success"/></div>
+                        <div invisible="company_done" title="To do"><i class="fa fa-fw fa-2x fa-circle-o text-muted"/></div>
+                        <div class="flex-grow-1"><h4 class="mb-1">Company details</h4><div class="text-muted">Fetches your name, address and tax ID from the official Finnish company register.</div></div>
+                        <button name="action_company" type="object" string="Fetch from register" class="btn-secondary text-nowrap" invisible="company_done"/>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3 border-top">
+                        <div title="Done" invisible="not language_done"><i class="fa fa-fw fa-2x fa-check-circle text-success"/></div>
+                        <div invisible="language_done" title="To do"><i class="fa fa-fw fa-2x fa-circle-o text-muted"/></div>
+                        <div class="flex-grow-1"><h4 class="mb-1">Finnish language</h4><div class="text-muted">Choose Finnish in the window that opens. Each user can then pick it in their preferences.</div></div>
+                        <button name="action_language" type="object" string="Add Finnish" class="btn-secondary text-nowrap" invisible="language_done"/>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3 border-top">
+                        <div title="Done" invisible="not chart_done"><i class="fa fa-fw fa-2x fa-check-circle text-success"/></div>
+                        <div invisible="chart_done" title="To do"><i class="fa fa-fw fa-2x fa-circle-o text-muted"/></div>
+                        <div class="flex-grow-1"><h4 class="mb-1">Finnish chart of accounts</h4><div class="text-muted">Loads the Finnish accounts, taxes and VAT report lines. Not possible once the company has journal entries.</div></div>
+                        <button name="action_chart" type="object" string="Load accounts" class="btn-secondary text-nowrap" invisible="chart_done" confirm="This replaces the current chart of accounts of this company. Continue?"/>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3 border-top">
+                        <div title="Done" invisible="not reference_done"><i class="fa fa-fw fa-2x fa-check-circle text-success"/></div>
+                        <div invisible="reference_done" title="To do"><i class="fa fa-fw fa-2x fa-circle-o text-muted"/></div>
+                        <div class="flex-grow-1"><h4 class="mb-1">Finnish reference numbers</h4><div class="text-muted">Prints a Finnish viitenumero on new customer invoices, so banks can match payments.</div></div>
+                        <button name="action_reference" type="object" string="Turn on" class="btn-secondary text-nowrap" invisible="reference_done"/>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3 border-top">
+                        <div title="Done" invisible="not bank_done"><i class="fa fa-fw fa-2x fa-check-circle text-success"/></div>
+                        <div invisible="bank_done" title="To do"><i class="fa fa-fw fa-2x fa-circle-o text-muted"/></div>
+                        <div class="flex-grow-1"><h4 class="mb-1">Bank account</h4><div class="text-muted">The IBAN your customers pay to.</div></div>
+                        <button name="action_bank" type="object" string="Add account" class="btn-secondary text-nowrap" invisible="bank_done"/>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3 border-top">
+                        <div title="Done" invisible="not einvoice_done"><i class="fa fa-fw fa-2x fa-check-circle text-success"/></div>
+                        <div invisible="einvoice_done" title="To do"><i class="fa fa-fw fa-2x fa-circle-o text-muted"/></div>
+                        <div class="flex-grow-1"><h4 class="mb-1">E-invoicing</h4><div class="text-muted">Registers the company in the Peppol network. Customers who only take Finvoice through a bank need a separate operator, such as Apix or Maventa.</div></div>
+                        <button name="action_einvoice" type="object" string="Register" class="btn-secondary text-nowrap" invisible="einvoice_done"/>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="fi_quickstart_action" model="ir.actions.server">
+        <field name="name">Finnish quick start</field>
+        <field name="model_id" ref="model_fi_quickstart"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+    </record>
+
+    <menuitem id="fi_quickstart_menu" name="Finnish quick start" parent="account.menu_finance_configuration" action="fi_quickstart_action" groups="account.group_account_manager" sequence="0"/>
+</odoo>

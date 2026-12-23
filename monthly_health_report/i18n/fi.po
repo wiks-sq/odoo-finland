@@ -1,0 +1,374 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* monthly_health_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 09:19+0000\n"
+"PO-Revision-Date: 2026-12-23 09:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid ""
+"%(count)s errors in the last %(days)s days. See Settings > Technical > "
+"Logging."
+msgstr "%(count)s virhettä viimeisten %(days)s päivän aikana. Katso Asetukset > Tekninen > Lokitus."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid ""
+"%(failed)s failed in the last %(days)s days, %(stuck)s waiting for over two "
+"hours."
+msgstr "Epäonnistuneita %(failed)s viimeisten %(days)s päivän aikana, yli kaksi tuntia odottaneita %(stuck)s."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "%(free)s free of %(total)s (%(percent)s%%) where the files are stored."
+msgstr "Tiedostojen levyllä vapaana %(free)s / %(total)s (%(percent)s %%)."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "%(names)s and %(count)s more"
+msgstr "%(names)s ja %(count)s muuta"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Add the recipients first: Settings > General Settings > Health report."
+msgstr "Lisää ensin vastaanottajat: Asetukset > Yleiset asetukset > Kuntoraportti."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "All %s jobs run on time."
+msgstr "Kaikki %s ajoa toimivat ajallaan."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "An installation or upgrade was left unfinished: %s."
+msgstr "Asennus tai päivitys on jäänyt kesken: %s."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Apps"
+msgstr "Sovellukset"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Change since %(date)s: %(sign)s%(size)s."
+msgstr "Muutos %(date)s jälkeen: %(sign)s%(size)s."
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__name
+msgid "Check"
+msgstr "Tarkistus"
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_form
+msgid "Check again"
+msgstr "Tarkista uudelleen"
+
+#. module: monthly_health_report
+#: model:ir.actions.server,name:monthly_health_report.health_report_action_run
+msgid "Check health now"
+msgstr "Tarkista kunto nyt"
+
+#. module: monthly_health_report
+#: model:ir.ui.menu,name:monthly_health_report.health_report_menu_run
+msgid "Check now"
+msgstr "Tarkista nyt"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__line_ids
+msgid "Checks"
+msgstr "Tarkistukset"
+
+#. module: monthly_health_report
+#: model:ir.model,name:monthly_health_report.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__create_uid
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__create_date
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Database %(database)s, files %(files)s."
+msgstr "Tietokanta %(database)s, tiedostot %(files)s."
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__database_bytes
+msgid "Database Bytes"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_form
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_list
+msgid "Date"
+msgstr "Päivä"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__detail
+msgid "Detail"
+msgstr "Tiedot"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Disk space"
+msgstr "Levytila"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__display_name
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__display_name
+#: model:ir.model.fields,field_description:monthly_health_report.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.ui.menu,name:monthly_health_report.health_report_menu_list
+msgid "Earlier reports"
+msgstr "Aiemmat raportit"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,help:monthly_health_report.field_res_config_settings__health_report_recipients
+msgid "Email addresses, separated by commas."
+msgstr "Sähköpostiosoitteet pilkuilla erotettuina."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Error log"
+msgstr "Virheloki"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Failing: %s."
+msgstr "Epäonnistuu: %s."
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__file_bytes
+msgid "File Bytes"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model,name:monthly_health_report.model_health_report
+#: model:ir.ui.menu,name:monthly_health_report.health_report_menu
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "Health report"
+msgstr "Kuntoraportti"
+
+#. module: monthly_health_report
+#: model:ir.model,name:monthly_health_report.model_health_report_line
+msgid "Health report check"
+msgstr "Kuntoraportin tarkistus"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Health report for %s"
+msgstr "Kuntoraportti: %s"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_res_config_settings__health_report_recipients
+msgid "Health report recipients"
+msgstr "Kuntoraportin vastaanottajat"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Health report, %(company)s: %(status)s"
+msgstr "Kuntoraportti, %(company)s: %(status)s"
+
+#. module: monthly_health_report
+#: model:ir.actions.server,name:monthly_health_report.ir_cron_monthly_ir_actions_server
+msgid "Health report: check and send"
+msgstr "Kuntoraportti: tarkista ja lähetä"
+
+#. module: monthly_health_report
+#: model:ir.actions.act_window,name:monthly_health_report.health_report_action
+msgid "Health reports"
+msgstr "Kuntoraportit"
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report__status__ok
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__ok
+msgid "Healthy"
+msgstr "Kunnossa"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__id
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__id
+#: model:ir.model.fields,field_description:monthly_health_report.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__write_uid
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__write_date
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "Monthly email"
+msgstr "Kuukausittainen sähköposti"
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report__status__warning
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__warning
+msgid "Needs a look"
+msgstr "Tarkista"
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report__status__error
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__error
+msgid "Needs fixing"
+msgstr "Vaatii korjausta"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "No errors in the last %s days."
+msgstr "Ei virheitä viimeisten %s päivän aikana."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "No failed or stuck messages."
+msgstr "Ei epäonnistuneita tai jumiin jääneitä viestejä."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "No unfinished installations or upgrades."
+msgstr "Ei keskeneräisiä asennuksia tai päivityksiä."
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__skipped
+msgid "Not checked"
+msgstr "Ei tarkistettu"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Not signed in for 90 days: %s."
+msgstr "Ei kirjautunut 90 päivään: %s."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Outgoing email"
+msgstr "Lähtevä sähköposti"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Over a day late: %s."
+msgstr "Yli päivän myöhässä: %s."
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__report_id
+msgid "Report"
+msgstr "Raportti"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Scheduled jobs"
+msgstr "Ajastetut ajot"
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_form
+msgid "Send by email"
+msgstr "Lähetä sähköpostilla"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__sent_to
+msgid "Sent To"
+msgstr "Lähetetty"
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "Sent on the first day of each month."
+msgstr "Lähetetään joka kuukauden ensimmäisenä päivänä."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Size"
+msgstr "Koko"
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__status
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__status
+msgid "Status"
+msgstr "Tila"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Switched off, although used in the last 45 days: %s."
+msgstr "Kytketty pois, vaikka käytössä viimeisten 45 päivän aikana: %s."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "This check could not be run. See the server log."
+msgstr "Tarkistusta ei voitu tehdä. Katso palvelimen loki."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "This server does not save its log to the database (log_db is off)."
+msgstr "Palvelin ei tallenna lokia tietokantaan (log_db ei ole käytössä)."
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Users"
+msgstr "Käyttäjät"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Users: %(users)s, of them administrators: %(admins)s."
+msgstr "Käyttäjiä %(users)s, joista ylläpitäjiä %(admins)s."
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "anna@example.com, it@example.com"
+msgstr ""

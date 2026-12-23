@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_partner_view_form" model="ir.ui.view">
+        <field name="name">res.partner.form.ytj</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_ytj_lookup" type="object" class="oe_stat_button" icon="fa-search"
+                        invisible="parent_id or country_code not in (False, 'FI')" groups="base.group_partner_manager">
+                    <div class="o_stat_info"><span class="o_stat_text">Company register</span></div>
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,373 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* monthly_health_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 09:19+0000\n"
+"PO-Revision-Date: 2026-12-23 09:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid ""
+"%(count)s errors in the last %(days)s days. See Settings > Technical > "
+"Logging."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid ""
+"%(failed)s failed in the last %(days)s days, %(stuck)s waiting for over two "
+"hours."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "%(free)s free of %(total)s (%(percent)s%%) where the files are stored."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "%(names)s and %(count)s more"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Add the recipients first: Settings > General Settings > Health report."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "All %s jobs run on time."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "An installation or upgrade was left unfinished: %s."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Apps"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Change since %(date)s: %(sign)s%(size)s."
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__name
+msgid "Check"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_form
+msgid "Check again"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.actions.server,name:monthly_health_report.health_report_action_run
+msgid "Check health now"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.ui.menu,name:monthly_health_report.health_report_menu_run
+msgid "Check now"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__line_ids
+msgid "Checks"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model,name:monthly_health_report.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__create_uid
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__create_date
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Database %(database)s, files %(files)s."
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__database_bytes
+msgid "Database Bytes"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_form
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_list
+msgid "Date"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__detail
+msgid "Detail"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Disk space"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__display_name
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__display_name
+#: model:ir.model.fields,field_description:monthly_health_report.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.ui.menu,name:monthly_health_report.health_report_menu_list
+msgid "Earlier reports"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,help:monthly_health_report.field_res_config_settings__health_report_recipients
+msgid "Email addresses, separated by commas."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Error log"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Failing: %s."
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__file_bytes
+msgid "File Bytes"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model,name:monthly_health_report.model_health_report
+#: model:ir.ui.menu,name:monthly_health_report.health_report_menu
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "Health report"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model,name:monthly_health_report.model_health_report_line
+msgid "Health report check"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Health report for %s"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_res_config_settings__health_report_recipients
+msgid "Health report recipients"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Health report, %(company)s: %(status)s"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.actions.server,name:monthly_health_report.ir_cron_monthly_ir_actions_server
+msgid "Health report: check and send"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.actions.act_window,name:monthly_health_report.health_report_action
+msgid "Health reports"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report__status__ok
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__ok
+msgid "Healthy"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__id
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__id
+#: model:ir.model.fields,field_description:monthly_health_report.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__write_uid
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__write_date
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "Monthly email"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report__status__warning
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__warning
+msgid "Needs a look"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report__status__error
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__error
+msgid "Needs fixing"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "No errors in the last %s days."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "No failed or stuck messages."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "No unfinished installations or upgrades."
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields.selection,name:monthly_health_report.selection__health_report_line__status__skipped
+msgid "Not checked"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Not signed in for 90 days: %s."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Outgoing email"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Over a day late: %s."
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__report_id
+msgid "Report"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Scheduled jobs"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.health_report_view_form
+msgid "Send by email"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__sent_to
+msgid "Sent To"
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "Sent on the first day of each month."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Size"
+msgstr ""
+
+#. module: monthly_health_report
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report__status
+#: model:ir.model.fields,field_description:monthly_health_report.field_health_report_line__status
+msgid "Status"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Switched off, although used in the last 45 days: %s."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "This check could not be run. See the server log."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "This server does not save its log to the database (log_db is off)."
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Users"
+msgstr ""
+
+#. module: monthly_health_report
+#. odoo-python
+#: code:addons/monthly_health_report/models/health_report.py:0
+msgid "Users: %(users)s, of them administrators: %(admins)s."
+msgstr ""
+
+#. module: monthly_health_report
+#: model_terms:ir.ui.view,arch_db:monthly_health_report.res_config_settings_view_form
+msgid "anna@example.com, it@example.com"
+msgstr ""

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="health_report_view_list" model="ir.ui.view">
+        <field name="name">health.report.list</field>
+        <field name="model">health.report</field>
+        <field name="arch" type="xml">
+            <list create="0">
+                <field name="create_date" string="Date" widget="datetime"/>
+                <field name="status" widget="badge" decoration-success="status == 'ok'" decoration-warning="status == 'warning'" decoration-danger="status == 'error'"/>
+                <field name="sent_to"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="health_report_view_form" model="ir.ui.view">
+        <field name="name">health.report.form</field>
+        <field name="model">health.report</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <header>
+                    <button name="action_send" type="object" string="Send by email" class="btn-primary"/>
+                    <button name="action_run_now" type="object" string="Check again"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="create_date" string="Date"/>
+                        <field name="status" widget="badge" decoration-success="status == 'ok'" decoration-warning="status == 'warning'" decoration-danger="status == 'error'"/>
+                        <field name="sent_to" invisible="not sent_to"/>
+                    </group>
+                    <field name="line_ids" nolabel="1">
+                        <list no_open="1">
+                            <field name="name"/>
+                            <field name="status" widget="badge" decoration-success="status == 'ok'" decoration-warning="status == 'warning'" decoration-danger="status == 'error'"/>
+                            <field name="detail"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="health_report_action" model="ir.actions.act_window">
+        <field name="name">Health reports</field>
+        <field name="res_model">health.report</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="health_report_action_run" model="ir.actions.server">
+        <field name="name">Check health now</field>
+        <field name="model_id" ref="model_health_report"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_run_now()</field>
+    </record>
+
+    <menuitem id="health_report_menu" name="Health report" parent="base.menu_administration" groups="base.group_system" sequence="50"/>
+    <menuitem id="health_report_menu_run" name="Check now" parent="health_report_menu" action="health_report_action_run" groups="base.group_system" sequence="1"/>
+    <menuitem id="health_report_menu_list" name="Earlier reports" parent="health_report_menu" action="health_report_action" groups="base.group_system" sequence="2"/>
+</odoo>

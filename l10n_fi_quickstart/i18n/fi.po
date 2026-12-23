@@ -1,0 +1,225 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_fi_quickstart
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 09:19+0000\n"
+"PO-Revision-Date: 2026-12-23 09:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Add Finnish"
+msgstr "Lisää suomi"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Add account"
+msgstr "Lisää tili"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__bank_done
+msgid "Bank Done"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Bank account"
+msgstr "Pankkitili"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__chart_done
+msgid "Chart Done"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid ""
+"Choose Finnish in the window that opens. Each user can then pick it in their"
+" preferences."
+msgstr "Valitse suomi avautuvasta ikkunasta. Sen jälkeen jokainen käyttäjä voi ottaa sen käyttöön omissa asetuksissaan."
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__company_id
+msgid "Company"
+msgstr "Yritys"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__company_done
+msgid "Company Done"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Company details"
+msgstr "Yrityksen tiedot"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Done"
+msgstr "Tehty"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__done_count
+msgid "Done Count"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "E-invoicing"
+msgstr "Verkkolaskut"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__einvoice_done
+msgid "Einvoice Done"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Fetch from register"
+msgstr "Hae rekisteristä"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid ""
+"Fetches your name, address and tax ID from the official Finnish company "
+"register."
+msgstr "Hakee yrityksen nimen, osoitteen ja ALV-tunnuksen virallisesta yritysrekisteristä."
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Finnish chart of accounts"
+msgstr "Suomalainen tilikartta"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Finnish language"
+msgstr "Suomen kieli"
+
+#. module: l10n_fi_quickstart
+#. odoo-python
+#: code:addons/l10n_fi_quickstart/wizard/fi_quickstart.py:0
+#: model:ir.actions.server,name:l10n_fi_quickstart.fi_quickstart_action
+#: model:ir.model,name:l10n_fi_quickstart.model_fi_quickstart
+#: model:ir.ui.menu,name:l10n_fi_quickstart.fi_quickstart_menu
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Finnish quick start"
+msgstr "Suomi-aloitus"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Finnish reference numbers"
+msgstr "Suomalaiset viitenumerot"
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__language_done
+msgid "Language Done"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Load accounts"
+msgstr "Lataa tilikartta"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid ""
+"Loads the Finnish accounts, taxes and VAT report lines. Not possible once "
+"the company has journal entries."
+msgstr "Lataa suomalaiset tilit, verot ja ALV-raportin rivit. Ei onnistu enää, kun yrityksellä on kirjauksia."
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid ""
+"Prints a Finnish viitenumero on new customer invoices, so banks can match "
+"payments."
+msgstr "Lisää uusiin myyntilaskuihin suomalaisen viitenumeron, jolla maksut kohdistuvat oikein."
+
+#. module: l10n_fi_quickstart
+#: model:ir.model.fields,field_description:l10n_fi_quickstart.field_fi_quickstart__reference_done
+msgid "Reference Done"
+msgstr ""
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Register"
+msgstr "Rekisteröi"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid ""
+"Registers the company in the Peppol network. Customers who only take "
+"Finvoice through a bank need a separate operator, such as Apix or Maventa."
+msgstr "Rekisteröi yrityksen Peppol-verkkoon. Jos asiakas ottaa vastaan vain Finvoice-laskuja pankin kautta, tarvitset erillisen operaattorin, kuten Apixin tai Maventan."
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "The IBAN your customers pay to."
+msgstr "IBAN-tilinumero, jolle asiakkaat maksavat."
+
+#. module: l10n_fi_quickstart
+#. odoo-python
+#: code:addons/l10n_fi_quickstart/wizard/fi_quickstart.py:0
+msgid ""
+"This company already has journal entries, so its chart of accounts cannot be"
+" replaced."
+msgstr "Yrityksellä on jo kirjauksia, joten sen tilikarttaa ei voi enää vaihtaa."
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "This replaces the current chart of accounts of this company. Continue?"
+msgstr "Tämä korvaa yrityksen nykyisen tilikartan. Jatketaanko?"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "To do"
+msgstr "Tekemättä"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "Turn on"
+msgstr "Ota käyttöön"
+
+#. module: l10n_fi_quickstart
+#: model_terms:ir.ui.view,arch_db:l10n_fi_quickstart.fi_quickstart_view_form
+msgid "of 6 steps done"
+msgstr "/ 6 vaihetta tehty"
